@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+    <title>Heraldry mark</title>
+    <clipPath id="tile">
+        <path d="M16 16H240V118Q240 206 128 244Q16 206 16 118Z" />
+    </clipPath>
+    <path d="M16 16H240V118Q240 206 128 244Q16 206 16 118Z" fill="#c8651b" />
+    <g clip-path="url(#tile)">
+        <path d="M16 16H128V130H16Z M128 130H240V250H128Z" fill="#c8651b" />
+        <path d="M128 16H240V130H128Z M16 130H128V250H16Z" fill="#8c2358" />
+    </g>
+    <g clip-path="url(#tile)">
+        <g transform="translate(-526.12,-351.20) scale(1.8)">
+            <mask id="stk" maskUnits="userSpaceOnUse" x="330" y="200" width="70" height="300">
+                <rect x="330" y="200" width="70" height="300" fill="#fff" />
+                <rect x="330" y="448.7" width="70" height="2.0" fill="#000" />
+                <rect x="330" y="401.0" width="70" height="2.0" fill="#000" />
+                <rect x="330" y="357.59999999999997" width="70" height="2.0" fill="#000" />
+                <rect x="330" y="318.5" width="70" height="2.0" fill="#000" />
+                <rect x="330" y="273" width="70" height="2.0" fill="#000" />
+            </mask>
+            <g mask="url(#stk)">
+                <path d="M344.5 492 L348.7 273 H378.1 L382.3 492 Z" fill="#fffff0" />
+                <path d="M354 492 L356.1 273" stroke="#8c2358" stroke-width="2.2" />
+                <path d="M372.9 492 L370.8 273" stroke="#c8651b" stroke-width="2.2" />
+                <path d="M349.8 429.8h27.3" stroke="#2f7a3b" stroke-width="2.2" />
+                <path d="M350.7 382.1h25.4" stroke="#a3212b" stroke-width="2.2" />
+                <path d="M351.5 340.8h23.8" stroke="#244f9e" stroke-width="2.2" />
+                <rect x="341.9" y="444.5" width="43.1" height="4.2" rx="2" fill="#fffff0" />
+                <rect x="342.8" y="396.8" width="41.3" height="4.2" rx="2" fill="#fffff0" />
+                <rect x="343.6" y="353.4" width="39.6" height="4.2" rx="2" fill="#fffff0" />
+                <rect x="344.4" y="314.3" width="38.1" height="4.2" rx="2" fill="#fffff0" />
+                <rect x="340.3" y="266" width="46.2" height="7" rx="2" fill="#fffff0" />
+                <path
+                    d="M357.90 424.50H368.90V432.50Q368.90 438.10 363.40 440.50Q357.90 438.10 357.90 432.50Z"
+                    fill="#2f7a3b" />
+                <clipPath id="w0">
+                    <path
+                        d="M357.90 424.50H368.90V432.50Q368.90 438.10 363.40 440.50Q357.90 438.10 357.90 432.50Z"
+                        fill="#000" />
+                </clipPath>
+                <path clip-path="url(#w0)" d="M357.9 440.5L368.9 424.5H357.9Z" fill="#5fae6b" />
+                <path
+                    d="M357.90 424.50H368.90V432.50Q368.90 438.10 363.40 440.50Q357.90 438.10 357.90 432.50Z"
+                    fill="none" stroke="#d9a520" stroke-width="0.9" />
+                <path
+                    d="M357.90 376.80H368.90V384.80Q368.90 390.40 363.40 392.80Q357.90 390.40 357.90 384.80Z"
+                    fill="#a3212b" />
+                <clipPath id="w1">
+                    <path
+                        d="M357.90 376.80H368.90V384.80Q368.90 390.40 363.40 392.80Q357.90 390.40 357.90 384.80Z"
+                        fill="#000" />
+                </clipPath>
+                <path clip-path="url(#w1)" d="M357.9 376.8H368.9V382.88H357.9Z" fill="#d4545e" />
+                <path
+                    d="M357.90 376.80H368.90V384.80Q368.90 390.40 363.40 392.80Q357.90 390.40 357.90 384.80Z"
+                    fill="none" stroke="#d9a520" stroke-width="0.9" />
+                <path
+                    d="M357.90 333.40H368.90V341.40Q368.90 347.00 363.40 349.40Q357.90 347.00 357.90 341.40Z"
+                    fill="#244f9e" />
+                <clipPath id="w2">
+                    <path
+                        d="M357.90 333.40H368.90V341.40Q368.90 347.00 363.40 349.40Q357.90 347.00 357.90 341.40Z"
+                        fill="#000" />
+                </clipPath>
+                <path clip-path="url(#w2)"
+                    d="M357.9 333.4H363.4V341.4H357.9ZM363.4 341.4H368.9V349.4H363.4Z"
+                    fill="#5b86d0" />
+                <path
+                    d="M357.90 333.40H368.90V341.40Q368.90 347.00 363.40 349.40Q357.90 347.00 357.90 341.40Z"
+                    fill="none" stroke="#d9a520" stroke-width="0.9" />
+            </g>
+            <g transform="translate(0 -2.0)">
+                <path d="M353.1 247.5 L363.4 214 V247.5Z" fill="#fffff0" />
+                <path d="M363.4 214 L373.7 247.5 H363.4Z" fill="#b99d62" />
+            </g>
+            <rect x="353.1" y="252" width="20.6" height="12" fill="#fffff0" />
+            <rect x="351.1" y="247.5" width="24.6" height="3" rx="1" fill="#fffff0" />
+        </g>
+    </g>
+    <path d="M16 16H240V118Q240 206 128 244Q16 206 16 118Z" fill="none" stroke="#b99d62"
+        stroke-width="6" stroke-linejoin="round" />
+</svg>

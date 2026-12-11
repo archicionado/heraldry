@@ -1,0 +1,14 @@
+<ol class="chapter-list">
+{{ range .Pages.ByWeight }}
+  <li>
+    <a href="{{ .RelPermalink }}">
+      <span class="num">{{ printf "%02d" .Weight }}</span>
+      <span class="body">
+        <strong>{{ .Title }}</strong>
+        <span class="sum">{{ .Params.summary }}</span>
+        <span class="meta">{{ partial "trail.html" . }}{{ mul .ReadingTime 2 }} min · {{ with .Params.view }}{{ . }}{{ else }}essay{{ end }}</span>
+      </span>
+    </a>
+  </li>
+{{ end }}
+</ol>

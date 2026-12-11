@@ -1,0 +1,1 @@
+<aside class="callout quote"><span class="label">{{ .Get "label" | default "Quote" }}</span>{{ .Inner | markdownify }}{{ with .Get "by" }}<cite>{{ . }}</cite>{{ end }}</aside>

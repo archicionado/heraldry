@@ -1,0 +1,10 @@
+{{ define "main" }}
+<section class="page-head">
+  <p class="kicker">{{ with .Params.kicker }}{{ . }}{{ else }}Heraldry Tales{{ end }}</p>
+  <h1>{{ .Title }}</h1>
+  <div class="lede">{{ .Content }}</div>
+</section>
+<section class="chapters">
+  {{ partial "chapters.html" . }}
+</section>
+{{ end }}

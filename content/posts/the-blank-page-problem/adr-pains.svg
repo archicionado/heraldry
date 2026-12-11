@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" width="1100" height="700" role="img" aria-label="Six reasons a folder of ADRs is hard to follow: A folder of files, Chains read in sequence, Blind to the model, Impact stays implicit, Time hides in the text, Deaf to the radar.   What we keep: Short and readable, Context and consequences, Versioned with the code, Written by the team.">
+  <style>
+    text { font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif; }
+    .title { font-size: 26px; fill: #b99d62; letter-spacing: 1px; }
+    .sub { font-size: 15px; fill: #b8b39b; font-style: italic; }
+    .h { font-size: 19px; fill: #fffff0; }
+    .t { font-size: 15px; fill: #b8b39b; }
+    .n { font-size: 14px; fill: #fffff0; }
+    .keep { font-size: 17px; fill: #fffff0; }
+  </style>
+  <rect width="1100" height="700" fill="#0c1a1f"/>
+
+  <text x="550" y="58" text-anchor="middle" class="title">ADRs: a fine habit, a hard chain to follow</text>
+  <text x="550" y="84" text-anchor="middle" class="sub">What we love stays. What we miss is the link between a decision and the rest.</text>
+
+  <g>
+    <rect x="40" y="116" width="320" height="190" rx="6" fill="#11262d" stroke="#244f9e" stroke-opacity=".65"/>
+    <rect x="40" y="116" width="320" height="6" rx="3" fill="#244f9e"/>
+    <circle cx="72" cy="158" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="72" y="163" text-anchor="middle" class="n">1</text>
+    <text x="98" y="164" class="h">A folder of files</text>
+    <text x="64" y="204" class="t">Each decision is one markdown file</text>
+    <text x="64" y="226" class="t">among many. The number gives the</text>
+    <text x="64" y="248" class="t">order, not the meaning, so the</text>
+    <text x="64" y="270" class="t">big picture is yours to rebuild.</text>
+  </g>
+
+  <g>
+    <rect x="390" y="116" width="320" height="190" rx="6" fill="#11262d" stroke="#c8651b" stroke-opacity=".65"/>
+    <rect x="390" y="116" width="320" height="6" rx="3" fill="#c8651b"/>
+    <circle cx="422" cy="158" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="422" y="163" text-anchor="middle" class="n">2</text>
+    <text x="448" y="164" class="h">Chains read in sequence</text>
+    <text x="414" y="204" class="t">To follow a decision you jump from</text>
+    <text x="414" y="226" class="t">file to file, holding supersession</text>
+    <text x="414" y="248" class="t">in your head. Nothing shows the</text>
+    <text x="414" y="270" class="t">chain at a glance.</text>
+  </g>
+
+  <g>
+    <rect x="740" y="116" width="320" height="190" rx="6" fill="#11262d" stroke="#b99d62" stroke-opacity=".65"/>
+    <rect x="740" y="116" width="320" height="6" rx="3" fill="#b99d62"/>
+    <circle cx="772" cy="158" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="772" y="163" text-anchor="middle" class="n">3</text>
+    <text x="798" y="164" class="h">Blind to the model</text>
+    <text x="764" y="204" class="t">The ADR knows which elements it</text>
+    <text x="764" y="226" class="t">touched. The model does not. You</text>
+    <text x="764" y="248" class="t">cannot go from a container to the</text>
+    <text x="764" y="270" class="t">decisions that shaped it.</text>
+  </g>
+
+  <g>
+    <rect x="40" y="326" width="320" height="190" rx="6" fill="#11262d" stroke="#a3212b" stroke-opacity=".65"/>
+    <rect x="40" y="326" width="320" height="6" rx="3" fill="#a3212b"/>
+    <circle cx="72" cy="368" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="72" y="373" text-anchor="middle" class="n">4</text>
+    <text x="98" y="374" class="h">Impact stays implicit</text>
+    <text x="64" y="414" class="t">Which elements are still affected?</text>
+    <text x="64" y="436" class="t">Which decisions went stale? You</text>
+    <text x="64" y="458" class="t">learn it by reading, and only</text>
+    <text x="64" y="480" class="t">if you think to ask.</text>
+  </g>
+
+  <g>
+    <rect x="390" y="326" width="320" height="190" rx="6" fill="#11262d" stroke="#2f7a3b" stroke-opacity=".65"/>
+    <rect x="390" y="326" width="320" height="6" rx="3" fill="#2f7a3b"/>
+    <circle cx="422" cy="368" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="422" y="373" text-anchor="middle" class="n">5</text>
+    <text x="448" y="374" class="h">Time hides in the text</text>
+    <text x="414" y="414" class="t">Proposed, accepted, superseded:</text>
+    <text x="414" y="436" class="t">the dates sit in the prose. There</text>
+    <text x="414" y="458" class="t">is no timeline of how the</text>
+    <text x="414" y="480" class="t">architecture was shaped.</text>
+  </g>
+
+  <g>
+    <rect x="740" y="326" width="320" height="190" rx="6" fill="#11262d" stroke="#8c2358" stroke-opacity=".65"/>
+    <rect x="740" y="326" width="320" height="6" rx="3" fill="#8c2358"/>
+    <circle cx="772" cy="368" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="772" y="373" text-anchor="middle" class="n">6</text>
+    <text x="798" y="374" class="h">Deaf to the radar</text>
+    <text x="764" y="414" class="t">A decision picks technologies, and</text>
+    <text x="764" y="436" class="t">the radar never hears of it. You</text>
+    <text x="764" y="458" class="t">cannot tell it chose something we</text>
+    <text x="764" y="480" class="t">now hold.</text>
+  </g>
+
+  <line x1="40" y1="552" x2="1060" y2="552" stroke="#b99d62" stroke-opacity=".5"/>
+  <text x="550" y="588" text-anchor="middle" class="title" style="font-size:20px">What we keep</text>
+  <g class="keep" text-anchor="middle">
+    <text x="168" y="630">Short and readable</text>
+    <text x="423" y="630">Context and consequences</text>
+    <text x="678" y="630">Versioned with the code</text>
+    <text x="933" y="630">Written by the team</text>
+  </g>
+  <g fill="#b99d62">
+    <circle cx="295" cy="624" r="3"/>
+    <circle cx="550" cy="624" r="3"/>
+    <circle cx="805" cy="624" r="3"/>
+  </g>
+  <text x="550" y="670" text-anchor="middle" class="sub">Heraldry places every decision on the model and in time.</text>
+</svg>

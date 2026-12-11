@@ -1,0 +1,7 @@
+{{- /* The C4-to-map table, fed by data/vocabulary.json (shared with the explorer). Inner rows are appended after the levels. */ -}}
+{{- $t := "| C4 | Map | In Heraldry |\n|---|---|---|\n" -}}
+{{- range site.Data.vocabulary.levels -}}
+{{- $t = printf "%s| %s | %s | %s |\n" $t .c4 (.name | title) .gloss -}}
+{{- end -}}
+{{- $t = printf "%s%s" $t (.Inner | default "") -}}
+{{- $t | markdownify -}}

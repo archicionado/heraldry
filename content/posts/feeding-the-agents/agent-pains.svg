@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" width="1100" height="700" role="img" aria-label="Six reasons agents struggle with slides, diagrams and snapshots: Unstructured, Heterogeneous, Semanticless, Frozen, Inference, not reading, No way to verify.   What structured text gives them: Named elements, Explicit links, Same shape every time, Versioned in Git.">
+  <style>
+    text { font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif; }
+    .title { font-size: 26px; fill: #b99d62; letter-spacing: 1px; }
+    .sub { font-size: 15px; fill: #b8b39b; font-style: italic; }
+    .h { font-size: 19px; fill: #fffff0; }
+    .t { font-size: 15px; fill: #b8b39b; }
+    .n { font-size: 14px; fill: #fffff0; }
+    .keep { font-size: 17px; fill: #fffff0; }
+  </style>
+  <rect width="1100" height="700" fill="#0c1a1f"/>
+
+  <text x="550" y="58" text-anchor="middle" class="title">What agents choke on</text>
+  <text x="550" y="84" text-anchor="middle" class="sub">Made for human eyes, so an agent has to guess.</text>
+
+  <g>
+    <rect x="40" y="116" width="320" height="190" rx="6" fill="#11262d" stroke="#244f9e" stroke-opacity=".65"/>
+    <rect x="40" y="116" width="320" height="6" rx="3" fill="#244f9e"/>
+    <circle cx="72" cy="158" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="72" y="163" text-anchor="middle" class="n">1</text>
+    <text x="98" y="164" class="h">Unstructured</text>
+    <text x="64" y="204" class="t">A box on a slide has no identity,</text>
+    <text x="64" y="226" class="t">and an arrow has no meaning</text>
+    <text x="64" y="248" class="t">beyond its pixels. Nothing is</text>
+    <text x="64" y="270" class="t">there to look up.</text>
+  </g>
+
+  <g>
+    <rect x="390" y="116" width="320" height="190" rx="6" fill="#11262d" stroke="#c8651b" stroke-opacity=".65"/>
+    <rect x="390" y="116" width="320" height="6" rx="3" fill="#c8651b"/>
+    <circle cx="422" cy="158" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="422" y="163" text-anchor="middle" class="n">2</text>
+    <text x="448" y="164" class="h">Heterogeneous</text>
+    <text x="414" y="204" class="t">Every deck invents its own legend,</text>
+    <text x="414" y="226" class="t">its own colours, its own words.</text>
+    <text x="414" y="248" class="t">No two sources agree on what</text>
+    <text x="414" y="270" class="t">a shape stands for.</text>
+  </g>
+
+  <g>
+    <rect x="740" y="116" width="320" height="190" rx="6" fill="#11262d" stroke="#b99d62" stroke-opacity=".65"/>
+    <rect x="740" y="116" width="320" height="6" rx="3" fill="#b99d62"/>
+    <circle cx="772" cy="158" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="772" y="163" text-anchor="middle" class="n">3</text>
+    <text x="798" y="164" class="h">Semanticless</text>
+    <text x="764" y="204" class="t">Nothing says a rectangle is a</text>
+    <text x="764" y="226" class="t">system and not a team, or that</text>
+    <text x="764" y="248" class="t">a line is a call and not a</text>
+    <text x="764" y="270" class="t">wish.</text>
+  </g>
+
+  <g>
+    <rect x="40" y="326" width="320" height="190" rx="6" fill="#11262d" stroke="#a3212b" stroke-opacity=".65"/>
+    <rect x="40" y="326" width="320" height="6" rx="3" fill="#a3212b"/>
+    <circle cx="72" cy="368" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="72" y="373" text-anchor="middle" class="n">4</text>
+    <text x="98" y="374" class="h">Frozen</text>
+    <text x="64" y="414" class="t">A snapshot is as old as the day it</text>
+    <text x="64" y="436" class="t">was pasted. Nobody can tell</text>
+    <text x="64" y="458" class="t">whether it still matches the</text>
+    <text x="64" y="480" class="t">system it shows.</text>
+  </g>
+
+  <g>
+    <rect x="390" y="326" width="320" height="190" rx="6" fill="#11262d" stroke="#2f7a3b" stroke-opacity=".65"/>
+    <rect x="390" y="326" width="320" height="6" rx="3" fill="#2f7a3b"/>
+    <circle cx="422" cy="368" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="422" y="373" text-anchor="middle" class="n">5</text>
+    <text x="448" y="374" class="h">Inference, not reading</text>
+    <text x="414" y="414" class="t">Even as agents level up, starting</text>
+    <text x="414" y="436" class="t">from an image means inferring.</text>
+    <text x="414" y="458" class="t">Inference is a roll of the dice,</text>
+    <text x="414" y="480" class="t">lucky or not, never deterministic.</text>
+  </g>
+
+  <g>
+    <rect x="740" y="326" width="320" height="190" rx="6" fill="#11262d" stroke="#8c2358" stroke-opacity=".65"/>
+    <rect x="740" y="326" width="320" height="6" rx="3" fill="#8c2358"/>
+    <circle cx="772" cy="368" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="772" y="373" text-anchor="middle" class="n">6</text>
+    <text x="798" y="374" class="h">No way to verify</text>
+    <text x="764" y="414" class="t">A guess drawn from pixels leaves</text>
+    <text x="764" y="436" class="t">nothing to check against. It is</text>
+    <text x="764" y="458" class="t">delivered with confidence, and</text>
+    <text x="764" y="480" class="t">a wrong answer looks the same.</text>
+  </g>
+
+  <line x1="40" y1="552" x2="1060" y2="552" stroke="#b99d62" stroke-opacity=".5"/>
+  <text x="550" y="588" text-anchor="middle" class="title" style="font-size:20px">What structured text gives them</text>
+  <g class="keep" text-anchor="middle">
+    <text x="168" y="630">Named elements</text>
+    <text x="423" y="630">Explicit links</text>
+    <text x="678" y="630">Same shape every time</text>
+    <text x="933" y="630">Versioned in Git</text>
+  </g>
+  <g fill="#b99d62">
+    <circle cx="295" cy="624" r="3"/>
+    <circle cx="550" cy="624" r="3"/>
+    <circle cx="805" cy="624" r="3"/>
+  </g>
+  <text x="550" y="670" text-anchor="middle" class="sub">Read, do not guess: the same question gets the same answer.</text>
+</svg>

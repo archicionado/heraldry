@@ -1,0 +1,20 @@
+services:
+  hugo:
+    image: hugomods/hugo:exts-0.146.0
+    working_dir: /src
+    volumes:
+      - .:/src
+    ports:
+      - "1314:1314"
+    environment:
+      HUGO_CACHEDIR: /tmp/hugo_cache
+    # Polling because file events are not forwarded from Windows bind mounts.
+    command: >
+      hugo server
+      --bind 0.0.0.0
+      --port 1314
+      --baseURL http://localhost:1314/
+      --appendPort=false
+      --poll 700ms
+      --disableFastRender
+      --buildDrafts
