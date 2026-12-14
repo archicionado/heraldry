@@ -1,0 +1,21 @@
+{{ define "main" }}
+<section class="hero">
+  <img class="hero-mark" src="{{ "brand/wordmark.svg" | relURL }}" alt="Heraldry">
+  <p class="kicker">Tales from the cartographer's trade</p>
+  <h1>{{ site.Params.tagline }}</h1>
+  <div class="lede">{{ .Content }}</div>
+  <p class="cta"><a class="btn" href="{{ "posts/the-blank-page-problem/" | relURL }}">Start with chapter 1</a>
+  <a class="btn ghost" href="{{ "posts/" | relURL }}">See all chapters</a></p>
+</section>
+
+<section class="paths">
+  <div class="architect"><a class="trail-link" href="{{ "trails/architect/" | relURL }}"><h3>Architect</h3><p>Start from the top: systems, decisions, radar. Descend only where it matters.</p><p class="steps">Follow the trail →</p></a></div>
+  <div class="teacher"><a class="trail-link" href="{{ "trails/teacher/" | relURL }}"><h3>Teacher</h3><p>Use the map as a classroom: campaigns, timelines, exercises. A master class is included.</p><p class="steps">Follow the trail →</p></a></div>
+  <div class="engineer"><a class="trail-link" href="{{ "trails/engineer/" | relURL }}"><h3>Engineer</h3><p>Start from the ground: components, technologies, routes. Climb to the big picture.</p><p class="steps">Follow the trail →</p></a></div>
+</section>
+
+<section class="chapters">
+  <h2>The series</h2>
+  {{ partial "chapters.html" (site.GetPage "/posts") }}
+</section>
+{{ end }}

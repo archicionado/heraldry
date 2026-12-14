@@ -1,0 +1,9 @@
+{{ define "main" }}
+<article class="about-page">
+  <header class="post-head">
+    <p class="kicker">{{ .Params.kicker }}</p>
+    <h1>{{ .Title }}</h1>
+  </header>
+  <div class="about-body">{{ .Content }}</div>
+</article>
+{{ end }}

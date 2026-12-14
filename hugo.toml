@@ -1,0 +1,45 @@
+baseURL = "https://archicionado.github.io/heraldry/"
+languageCode = "en"
+title = "Heraldry Tales"
+theme = "heraldry"
+enableRobotsTXT = true
+pluralizeListTitles = false
+
+# Explicit mounts replace Hugo's defaults so the root `assets` folder (README visuals) is not part of the build.
+[module]
+  [[module.mounts]]
+    source = "archetypes"
+    target = "archetypes"
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = "data"
+    target = "data"
+  [[module.mounts]]
+    source = "i18n"
+    target = "i18n"
+  [[module.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+
+[params]
+  tagline = "Architecture is a land to explore, not a position to defend."
+  repo = "https://github.com/archicionado/heraldry"
+  author = "Romain Vasseur"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  noClasses = false
+  style = "dracula"
+
+[taxonomies]
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS"]

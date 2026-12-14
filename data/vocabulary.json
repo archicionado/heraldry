@@ -1,0 +1,9 @@
+{
+  "levels": [
+    { "key": "person", "c4": "Person", "name": "banner-bearer", "plural": "banner-bearers", "gloss": "a person or an actor, carrying the banner of a house" },
+    { "key": "province", "c4": "Software system", "name": "province", "plural": "provinces", "gloss": "a territory, painted with its brand colours" },
+    { "key": "citadel", "c4": "Container", "name": "citadel", "plural": "citadels", "gloss": "a building whose silhouette follows its kind (database, queue, CLI, web UI)" },
+    { "key": "bastion", "c4": "Component", "name": "bastion", "plural": "bastions", "gloss": "a strongpoint built into the wall of a citadel: what you see when you zoom into it" }
+  ],
+  "qualifiers": ["keep", "cathedral", "vault", "pavilion", "harbour", "beacon", "farm", "smithy", "windmill"]
+}

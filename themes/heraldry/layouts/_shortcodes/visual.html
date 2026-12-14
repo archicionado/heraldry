@@ -1,0 +1,21 @@
+{{- $src := .Get "src" -}}
+{{- $kind := .Get "kind" | default "screenshot" -}}
+{{- $owner := $.Page -}}
+{{- with .Get "from" -}}{{- $owner = site.GetPage (printf "/posts/%s" .) | default $.Page -}}{{- end -}}
+{{- $res := $owner.Resources.GetMatch $src -}}
+<figure class="visual {{ $kind }}">
+  {{- if $res -}}
+    {{- if eq $kind "clip" -}}
+    <video src="{{ $res.RelPermalink }}" autoplay loop muted playsinline controls></video>
+    {{- else -}}
+    <img src="{{ $res.RelPermalink }}" alt="{{ .Get "caption" }}" loading="lazy">
+    {{- end -}}
+  {{- else -}}
+    <div class="placeholder">
+      <span class="ph-kind">{{ $kind }} · to come</span>
+      <span class="ph-todo">{{ .Get "todo" | default (.Get "caption") }}</span>
+      <code>{{ $src }}</code>
+    </div>
+  {{- end -}}
+  <figcaption>{{ .Get "caption" }}</figcaption>
+</figure>

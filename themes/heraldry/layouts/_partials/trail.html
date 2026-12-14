@@ -1,0 +1,7 @@
+{{- $paths := .Params.paths | default slice -}}
+{{- $deeper := .Params.deeper | default slice -}}
+{{- if or $paths $deeper -}}
+<span class="trail" role="img" aria-label="{{ with $paths }}Essential for: {{ delimit . ", " }}. {{ end }}{{ with $deeper }}Going deeper for: {{ delimit . ", " }}.{{ end }}">
+  {{- range slice "architect" "teacher" "engineer" }}{{ if in $paths . }}<i class="{{ . }}" title="{{ . | title }} trail: essential"></i>{{ else if in $deeper . }}<i class="{{ . }} deeper" title="{{ . | title }} trail: go deeper"></i>{{ else }}<i class="off"></i>{{ end }}{{ end -}}
+</span>
+{{- end -}}

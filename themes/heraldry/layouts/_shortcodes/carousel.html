@@ -1,0 +1,47 @@
+{{- $match := .Get "match" -}}
+{{- $owner := $.Page -}}
+{{- with .Get "from" -}}{{- $owner = site.GetPage (printf "/posts/%s" .) | default $.Page -}}{{- end -}}
+{{- $slides := $owner.Resources.Match $match -}}
+<figure class="visual carousel" data-carousel>
+  {{- if $slides -}}
+  <div class="car-track" tabindex="0" aria-label="{{ .Get "caption" }}">
+    {{- range $i, $s := $slides }}
+    <img src="{{ $s.RelPermalink }}" alt="{{ $.Get "caption" }}, card {{ add $i 1 }} of {{ len $slides }}" loading="lazy">
+    {{- end }}
+  </div>
+  <div class="car-bar">
+    <button type="button" data-dir="-1" aria-label="Previous card">‹</button>
+    <span class="car-count">1 / {{ len $slides }}</span>
+    <button type="button" data-dir="1" aria-label="Next card">›</button>
+  </div>
+  {{- else -}}
+  <div class="placeholder">
+    <span class="ph-kind">carousel · to come</span>
+    <code>{{ $match }}</code>
+  </div>
+  {{- end }}
+  <figcaption>{{ .Get "caption" }}</figcaption>
+</figure>
+{{- if not (.Page.Scratch.Get "carousel-js") -}}
+{{- .Page.Scratch.Set "carousel-js" true -}}
+<script>
+document.querySelectorAll('[data-carousel]').forEach(function (c) {
+  var track = c.querySelector('.car-track'), count = c.querySelector('.car-count');
+  if (!track) return;
+  var n = track.children.length;
+  function index() { return Math.round(track.scrollLeft / track.clientWidth); }
+  function show() { count.textContent = (index() + 1) + ' / ' + n; }
+  track.addEventListener('scroll', show, { passive: true });
+  c.querySelectorAll('button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var i = (index() + Number(b.dataset.dir) + n) % n;
+      track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
+    });
+  });
+  track.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') c.querySelector('[data-dir="1"]').click();
+    if (e.key === 'ArrowLeft') c.querySelector('[data-dir="-1"]').click();
+  });
+});
+</script>
+{{- end -}}

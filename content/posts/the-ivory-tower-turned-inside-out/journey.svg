@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 240" width="1400" height="240" role="img" aria-label="Seven steps from the chord-ring crest to the shield mark">
+  <rect width="1400" height="240" fill="#0c1a1f"/>
+  <g>
+    <rect x="8" y="16" width="184" height="208" rx="6" fill="#11262d" stroke="#b99d62" stroke-opacity="0.35" stroke-width="1"/>
+    <g transform="translate(100 122)"><g fill="none" stroke="#b99d62" stroke-width="3"><circle r="42"/><circle r="26"/><path d="M-60 0H60M0 -60V60M-42 -42L42 42M42 -42L-42 42" stroke-width="1.5"/></g></g>
+    <text x="100" y="44" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="16" fill="#c8651b" text-anchor="middle" letter-spacing="2">1</text>
+    <text x="100" y="208" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle">Rings and poles</text>
+  </g>
+  <g>
+    <rect x="208" y="16" width="184" height="208" rx="6" fill="#11262d" stroke="#b99d62" stroke-opacity="0.35" stroke-width="1"/>
+    <g transform="translate(300 122)"><g><rect x="-18" y="-50" width="36" height="24" fill="#b99d62"/><rect x="-18" y="-26" width="36" height="24" fill="#b99d62"/><rect x="-18" y="-2" width="36" height="24" fill="#b99d62"/><rect x="-18" y="22" width="36" height="24" fill="#b99d62"/></g></g>
+    <text x="300" y="44" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="16" fill="#c8651b" text-anchor="middle" letter-spacing="2">2</text>
+    <text x="300" y="208" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle">A tower in the letters</text>
+  </g>
+  <g>
+    <rect x="408" y="16" width="184" height="208" rx="6" fill="#11262d" stroke="#b99d62" stroke-opacity="0.35" stroke-width="1"/>
+    <g transform="translate(500 122)"><g><rect x="-18" y="-50" width="36" height="24" fill="#fffff0"/><rect x="-18" y="-26" width="36" height="24" fill="#fffff0"/><rect x="-18" y="-2" width="36" height="24" fill="#fffff0"/><rect x="-18" y="22" width="36" height="24" fill="#fffff0"/></g></g>
+    <text x="500" y="44" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="16" fill="#c8651b" text-anchor="middle" letter-spacing="2">3</text>
+    <text x="500" y="208" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle">Ivory</text>
+  </g>
+  <g>
+    <rect x="608" y="16" width="184" height="208" rx="6" fill="#11262d" stroke="#b99d62" stroke-opacity="0.35" stroke-width="1"/>
+    <g transform="translate(700 122)"><g><rect x="-18" y="-50" width="36" height="24" fill="#fffff0"/><rect x="-18" y="-26" width="36" height="24" fill="#fffff0"/><rect x="-18" y="-2" width="36" height="24" fill="#fffff0"/><rect x="-18" y="22" width="36" height="24" fill="#fffff0"/><path d="M-6 -42H6V-34Q6 -28 0 -26Q-6 -28 -6 -34Z" fill="#244f9e"/><path d="M-6 -18H6V-10Q6 -4 0 -2Q-6 -4 -6 -10Z" fill="#a3212b"/><path d="M-6 6H6V14Q6 20 0 22Q-6 20 -6 14Z" fill="#2f7a3b"/></g></g>
+    <text x="700" y="44" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="16" fill="#c8651b" text-anchor="middle" letter-spacing="2">4</text>
+    <text x="700" y="208" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle">Shield windows</text>
+  </g>
+  <g>
+    <rect x="808" y="16" width="184" height="208" rx="6" fill="#11262d" stroke="#b99d62" stroke-opacity="0.35" stroke-width="1"/>
+    <g transform="translate(900 122)"><g><rect x="-18" y="-49" width="36" height="22" fill="#fffff0"/><rect x="-18" y="-25" width="36" height="22" fill="#fffff0"/><rect x="-18" y="-1" width="36" height="22" fill="#fffff0"/><rect x="-18" y="23" width="36" height="22" fill="#fffff0"/><path d="M-6 -42H6V-34Q6 -28 0 -26Q-6 -28 -6 -34Z" fill="#244f9e"/><path d="M-6 -18H6V-10Q6 -4 0 -2Q-6 -4 -6 -10Z" fill="#a3212b"/><path d="M-6 6H6V14Q6 20 0 22Q-6 20 -6 14Z" fill="#2f7a3b"/></g></g>
+    <text x="900" y="44" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="16" fill="#c8651b" text-anchor="middle" letter-spacing="2">5</text>
+    <text x="900" y="208" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle">Hairline gaps</text>
+  </g>
+  <g>
+    <rect x="1008" y="16" width="184" height="208" rx="6" fill="#11262d" stroke="#b99d62" stroke-opacity="0.35" stroke-width="1"/>
+    <g transform="translate(1100 122)"><g><path d="M-18 -50L0 -72L18 -50Z" fill="#c8651b"/><path d="M0 -72L18 -50H0Z" fill="#8c2358"/><rect x="-18" y="-49" width="36" height="22" fill="#fffff0"/><rect x="-18" y="-25" width="36" height="22" fill="#fffff0"/><rect x="-18" y="-1" width="36" height="22" fill="#fffff0"/><rect x="-18" y="23" width="36" height="22" fill="#fffff0"/><path d="M-6 -42H6V-34Q6 -28 0 -26Q-6 -28 -6 -34Z" fill="#244f9e"/><path d="M-6 -18H6V-10Q6 -4 0 -2Q-6 -4 -6 -10Z" fill="#a3212b"/><path d="M-6 6H6V14Q6 20 0 22Q-6 20 -6 14Z" fill="#2f7a3b"/></g></g>
+    <text x="1100" y="44" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="16" fill="#c8651b" text-anchor="middle" letter-spacing="2">6</text>
+    <text x="1100" y="208" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle">Prism roof</text>
+  </g>
+  <g>
+    <rect x="1208" y="16" width="184" height="208" rx="6" fill="#11262d" stroke="#c8651b" stroke-opacity="1" stroke-width="2"/>
+    <g transform="translate(1300 122)"><g><clipPath id="s"><path d="M-44 -50H44V-8Q44 30 0 50Q-44 30 -44 -8Z"/></clipPath><g clip-path="url(#s)"><path d="M-44 -50H0V0H-44Z M0 0H44V50H0Z" fill="#c8651b"/><path d="M0 -50H44V0H0Z M-44 0H0V50H-44Z" fill="#8c2358"/><path d="M-12 -50L0 -66L12 -50V50H-12Z" fill="#fffff0" opacity=".92"/></g><path d="M-44 -50H44V-8Q44 30 0 50Q-44 30 -44 -8Z" fill="none" stroke="#b99d62" stroke-width="3"/></g></g>
+    <text x="1300" y="44" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="16" fill="#c8651b" text-anchor="middle" letter-spacing="2">7</text>
+    <text x="1300" y="208" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle">The shield mark</text>
+  </g>
+  <path d="M192 106l10 6l-10 6z" fill="#b99d62"/><path d="M392 106l10 6l-10 6z" fill="#b99d62"/><path d="M592 106l10 6l-10 6z" fill="#b99d62"/><path d="M792 106l10 6l-10 6z" fill="#b99d62"/><path d="M992 106l10 6l-10 6z" fill="#b99d62"/><path d="M1192 106l10 6l-10 6z" fill="#b99d62"/>
+</svg>

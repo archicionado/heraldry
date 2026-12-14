@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" width="1100" height="700" role="img" aria-label="Six questions Heraldry helps answer: Relationships tangled?, What breaks if this changes?, Is our technology sound?, Why is it this way?, Local or Remote?, Where do I start?.   Every answer is: One click away, Filtered, not drowned, Linked both ways, Built from the model.">
+  <style>
+    text { font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif; }
+    .title { font-size: 26px; fill: #b99d62; letter-spacing: 1px; }
+    .sub { font-size: 15px; fill: #b8b39b; font-style: italic; }
+    .h { font-size: 19px; fill: #fffff0; }
+    .t { font-size: 15px; fill: #b8b39b; }
+    .n { font-size: 14px; fill: #fffff0; }
+    .keep { font-size: 17px; fill: #fffff0; }
+  </style>
+  <rect width="1100" height="700" fill="#0c1a1f"/>
+
+  <text x="550" y="58" text-anchor="middle" class="title">Questions Heraldry helps you settle</text>
+  <text x="550" y="84" text-anchor="middle" class="sub">Each one used to cost a project. Now it costs a click.</text>
+
+  <g>
+    <rect x="40" y="116" width="320" height="190" rx="6" fill="#11262d" stroke="#244f9e" stroke-opacity=".65"/>
+    <rect x="40" y="116" width="320" height="6" rx="3" fill="#244f9e"/>
+    <circle cx="72" cy="158" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="72" y="163" text-anchor="middle" class="n">1</text>
+    <text x="98" y="164" class="h">Relationships tangled?</text>
+    <text x="64" y="204" class="t">Take the chord. Fold an arc, scope</text>
+    <text x="64" y="226" class="t">it to one subtree, and dynamic</text>
+    <text x="64" y="248" class="t">filters thin the ring while the</text>
+    <text x="64" y="270" class="t">hierarchy stays in view.</text>
+  </g>
+
+  <g>
+    <rect x="390" y="116" width="320" height="190" rx="6" fill="#11262d" stroke="#c8651b" stroke-opacity=".65"/>
+    <rect x="390" y="116" width="320" height="6" rx="3" fill="#c8651b"/>
+    <circle cx="422" cy="158" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="422" y="163" text-anchor="middle" class="n">2</text>
+    <text x="448" y="164" class="h">What breaks if this changes?</text>
+    <text x="414" y="204" class="t">Blast radius from one click: who</text>
+    <text x="414" y="226" class="t">calls it, who it calls, and which</text>
+    <text x="414" y="248" class="t">journeys cross it. No hunting</text>
+    <text x="414" y="270" class="t">through views.</text>
+  </g>
+
+  <g>
+    <rect x="740" y="116" width="320" height="190" rx="6" fill="#11262d" stroke="#b99d62" stroke-opacity=".65"/>
+    <rect x="740" y="116" width="320" height="6" rx="3" fill="#b99d62"/>
+    <circle cx="772" cy="158" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="772" y="163" text-anchor="middle" class="n">3</text>
+    <text x="798" y="164" class="h">Is our technology sound?</text>
+    <text x="764" y="204" class="t">Filter the radar by ring or tag,</text>
+    <text x="764" y="226" class="t">open an entry, and jump to the</text>
+    <text x="764" y="248" class="t">containers that use it. Drift</text>
+    <text x="764" y="270" class="t">shows before it hurts.</text>
+  </g>
+
+  <g>
+    <rect x="40" y="326" width="320" height="190" rx="6" fill="#11262d" stroke="#a3212b" stroke-opacity=".65"/>
+    <rect x="40" y="326" width="320" height="6" rx="3" fill="#a3212b"/>
+    <circle cx="72" cy="368" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="72" y="373" text-anchor="middle" class="n">4</text>
+    <text x="98" y="374" class="h">Why is it this way?</text>
+    <text x="64" y="414" class="t">The timeline sets each decision on</text>
+    <text x="64" y="436" class="t">its element and in time. Follow</text>
+    <text x="64" y="458" class="t">supersession without opening a</text>
+    <text x="64" y="480" class="t">single file.</text>
+  </g>
+
+  <g>
+    <rect x="390" y="326" width="320" height="190" rx="6" fill="#11262d" stroke="#2f7a3b" stroke-opacity=".65"/>
+    <rect x="390" y="326" width="320" height="6" rx="3" fill="#2f7a3b"/>
+    <circle cx="422" cy="368" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="422" y="373" text-anchor="middle" class="n">5</text>
+    <text x="448" y="374" class="h">Local or Remote?</text>
+    <text x="414" y="414" class="t">Deployments side by side: terrains</text>
+    <text x="414" y="436" class="t">in the world, sectors in the</text>
+    <text x="414" y="458" class="t">sunburst. See what moves, what</text>
+    <text x="414" y="480" class="t">grows, what is missing.</text>
+  </g>
+
+  <g>
+    <rect x="740" y="326" width="320" height="190" rx="6" fill="#11262d" stroke="#8c2358" stroke-opacity=".65"/>
+    <rect x="740" y="326" width="320" height="6" rx="3" fill="#8c2358"/>
+    <circle cx="772" cy="368" r="14" fill="#0c1a1f" stroke="#b99d62"/><text x="772" y="373" text-anchor="middle" class="n">6</text>
+    <text x="798" y="374" class="h">Where do I start?</text>
+    <text x="764" y="414" class="t">A royal progress walks a newcomer</text>
+    <text x="764" y="436" class="t">through every system: shield,</text>
+    <text x="764" y="458" class="t">technologies, who it serves.</text>
+    <text x="764" y="480" class="t">Built from the model.</text>
+  </g>
+
+  <line x1="40" y1="552" x2="1060" y2="552" stroke="#b99d62" stroke-opacity=".5"/>
+  <text x="550" y="588" text-anchor="middle" class="title" style="font-size:20px">Every answer is</text>
+  <g class="keep" text-anchor="middle">
+    <text x="168" y="630">One click away</text>
+    <text x="423" y="630">Filtered, not drowned</text>
+    <text x="678" y="630">Linked both ways</text>
+    <text x="933" y="630">Built from the model</text>
+  </g>
+  <g fill="#b99d62">
+    <circle cx="295" cy="624" r="3"/>
+    <circle cx="550" cy="624" r="3"/>
+    <circle cx="805" cy="624" r="3"/>
+  </g>
+  <text x="550" y="670" text-anchor="middle" class="sub">Reduce what you see, never where you are.</text>
+</svg>

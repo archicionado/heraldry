@@ -1,0 +1,48 @@
+{{ define "main" }}
+{{ $pages := where (site.GetPage "/posts").Pages.ByWeight "Params.series" true }}
+<article class="post">
+  <header class="post-head">
+    <p class="kicker">{{ partial "trail.html" . }}{{ if .Params.series }}Chapter {{ .Weight }} · {{ end }}{{ with .Params.view }}{{ . }}{{ else }}essay{{ end }} · {{ mul .ReadingTime 2 }} min read</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.summary }}<p class="lede">{{ . }}</p>{{ end }}
+  </header>
+  <div class="content">{{ .Content }}</div>
+  {{ if .Params.series }}
+  <nav class="pager">
+    {{ range $i, $p := $pages }}
+      {{ if eq $p.RelPermalink $.RelPermalink }}
+        {{ if gt $i 0 }}{{ with index $pages (sub $i 1) }}<a class="prev" href="{{ .RelPermalink }}"><small>← Previous</small>{{ .Title }}</a>{{ end }}{{ else }}<span></span>{{ end }}
+        {{ if lt (add $i 1) (len $pages) }}{{ with index $pages (add $i 1) }}<a class="next" href="{{ .RelPermalink }}"><small>Next →</small>{{ .Title }}</a>{{ end }}{{ else }}{{ with site.GetPage "/posts/the-cartographers-trade" }}<a class="next" href="{{ .RelPermalink }}"><small>Closing →</small>{{ .Title }}</a>{{ end }}{{ end }}
+      {{ end }}
+    {{ end }}
+  </nav>
+  <script type="application/json" id="trail-data">{
+    {{- range $i, $r := slice "architect" "teacher" "engineer" }}{{ if $i }},{{ end }}"{{ $r }}":[
+      {{- $first := true }}{{ range $pages }}{{ if in (.Params.paths | default slice) $r }}{{ if not $first }},{{ end }}{{ $first = false }}{"w":{{ .Weight }},"u":{{ .RelPermalink }},"t":{{ .Title }}}{{ end }}{{ end -}}
+    ]{{ end }}}</script>
+  <script>
+  (function () {
+    var trail = new URLSearchParams(location.search).get('trail');
+    var data = JSON.parse(document.getElementById('trail-data').textContent);
+    var list = data[trail], pager = document.querySelector('.pager');
+    if (!list || !pager) return;
+    var w = {{ .Weight }};
+    var prev = list.filter(function (c) { return c.w < w; }).pop();
+    var next = list.filter(function (c) { return c.w > w; })[0];
+    var link = function (c, cls, label) {
+      var a = document.createElement('a'); a.className = cls; a.href = c.u + '?trail=' + trail;
+      var s = document.createElement('small'); s.textContent = label; a.appendChild(s); a.appendChild(document.createTextNode(c.t)); return a;
+    };
+    pager.replaceChildren();
+    pager.appendChild(prev ? link(prev, 'prev', '← Previous on the ' + trail + ' trail') : document.createElement('span'));
+    if (next) pager.appendChild(link(next, 'next', 'Next on the ' + trail + ' trail →'));
+    else { var e = document.createElement('a'); e.className = 'next'; e.href = '{{ "trails/" | relURL }}' + trail + '/'; e.innerHTML = '<small>End of the trail</small>Back to the ' + trail + ' trail'; pager.appendChild(e); }
+  })();
+  </script>
+  {{ else if or .Params.prev .Params.next }}
+  <nav class="pager">
+    {{ with .Params.prev }}{{ with site.GetPage (printf "/posts/%s" .) }}<a class="prev" href="{{ .RelPermalink }}"><small>← Back to the chapter</small>{{ .Title }}</a>{{ end }}{{ else }}<span></span>{{ end }}
+    {{ with .Params.next }}{{ with site.GetPage (printf "/posts/%s" .) }}<a class="next" href="{{ .RelPermalink }}"><small>Next →</small>{{ .Title }}</a>{{ end }}{{ end }}
+  </nav>
+  {{ end }}
+{{ end }}

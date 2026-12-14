@@ -1,0 +1,25 @@
+{{ define "main" }}
+{{ $t := .Params.trail }}
+{{ $all := (site.GetPage "/posts").Pages.ByWeight }}
+<section class="page-head">
+  <p class="kicker">Trail</p>
+  <h1>{{ .Title }}</h1>
+  <div class="lede">{{ .Content }}</div>
+  <p>{{ range slice "architect" "teacher" "engineer" }}<a class="trail-chip{{ if eq . $t }} active{{ end }}" href="{{ printf "trails/%s/" . | relURL }}">{{ . | title }}</a>{{ end }}</p>
+</section>
+<section class="chapters">
+  <h2 class="tier-head">Essential</h2>
+  <ol class="chapter-list">
+  {{ range $all }}{{ if in (.Params.paths | default slice) $t }}
+    <li><a href="{{ .RelPermalink }}?trail={{ $t }}"><span class="num">{{ printf "%02d" .Weight }}</span><span class="body"><strong>{{ .Title }}</strong><span class="sum">{{ .Params.summary }}</span><span class="meta">{{ partial "trail.html" . }}{{ mul .ReadingTime 2 }} min</span></span></a></li>
+  {{ end }}{{ end }}
+  </ol>
+  <h2 class="tier-head">Go deeper</h2>
+  <ol class="chapter-list">
+  {{ range $all }}{{ if in (.Params.deeper | default slice) $t }}
+    <li class="tier-deeper"><a href="{{ .RelPermalink }}?trail={{ $t }}"><span class="num">{{ printf "%02d" .Weight }}</span><span class="body"><strong>{{ .Title }}</strong><span class="sum">{{ .Params.summary }}</span><span class="meta">{{ partial "trail.html" . }}{{ mul .ReadingTime 2 }} min</span></span></a></li>
+  {{ end }}{{ end }}
+  </ol>
+  <p class="trail-legend">Essential chapters are the trail: read them in order. The others deepen a topic the trail touches. The full list is on <a href="{{ "posts/" | relURL }}">the series page</a>.</p>
+</section>
+{{ end }}
