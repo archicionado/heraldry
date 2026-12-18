@@ -38,6 +38,13 @@ kicker: "About the cartographer"
 </section>
 
 <section class="about-block">
+<h2>How these tales are written</h2>
+<p class="about-intro">The thoughts are mine. The English is a team effort.</p>
+<p>English is not my first language, and my way of writing technical material, with analogies and a storytelling tone, tends to feel uncommon to native readers and can be hard to follow. So I write down my intent and my message, an AI assistant helps me shape and rephrase them, and I proofread and correct every page before it goes online. The ideas, the experience and the opinions come from me, and I stand behind every claim.</p>
+<p>If a passage reads too smooth, too polished or too abstract, tell me: <a href="https://github.com/RVR06/heraldry/discussions">the discussion board</a> is open, and your feedback has already changed these pages.</p>
+</section>
+
+<section class="about-block">
 <h2>If I were…</h2>
 <p class="about-intro">A <em>portrait chinois</em>, in heraldic dress.</p>
 <div class="chinois">

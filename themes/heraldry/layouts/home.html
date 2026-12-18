@@ -1,9 +1,11 @@
 {{ define "main" }}
 <section class="hero">
   <img class="hero-mark" src="{{ "brand/wordmark.svg" | relURL }}" alt="Heraldry">
-  <p class="kicker">Tales from the cartographer's trade</p>
-  <h1>{{ site.Params.tagline }}</h1>
+  <p class="kicker">{{ with .Params.kicker }}{{ . }}{{ else }}Tales from the cartographer's trade{{ end }}</p>
+  <h1>{{ with .Params.headline }}{{ . }}{{ else }}{{ site.Params.tagline }}{{ end }}</h1>
   <div class="lede">{{ .Content }}</div>
+  {{ with .Params.audience }}<p class="for-you">{{ . | markdownify }}</p>{{ end }}
+  {{ with .Params.motto }}<p class="motto">{{ . }}</p>{{ end }}
   <p class="cta"><a class="btn" href="{{ "posts/the-blank-page-problem/" | relURL }}">Start with chapter 1</a>
   <a class="btn ghost" href="{{ "posts/" | relURL }}">See all chapters</a></p>
 </section>

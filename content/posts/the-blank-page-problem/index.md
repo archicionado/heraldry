@@ -8,7 +8,15 @@ view: "story"
 date: 2026-11-24
 tags: ["architecture", "c4", "structurizr", "adr", "radar"]
 ---
-Every modern team is likely to have a C4 model, a bunch of ADRs and a tech radar, or at least should. Yet even those that do struggle to answer a simple question: *why is this here, who depends on it, and what did we decide about it?* The answer exists. It is spread over three tools and a dozen browser tabs.
+Picture a new joiner asking a simple question about your software: *why is this here, who depends on it, and what did we decide about it?* The answer exists, but it lives in three places: a set of architecture diagrams, a folder of decision records, and a list of approved technologies. Finding it means opening three tools and a dozen browser tabs.
+
+Those three have names, and you will meet them throughout these tales:
+
+- **A C4 model** is a way to draw software architecture at four zoom levels, from the whole system down to its parts. **Structurizr** is a tool for the code-first approach: you write that model as text and generate the diagrams from it.
+- **ADRs** (Architecture Decision Records) are short documents that note one decision: what was chosen, why, and what was rejected.
+- **A tech radar** is a list of technologies sorted into maturity rings, so a team knows what it recommends.
+
+You do not need to know any of them already. This chapter explains why they leave us lost, which is where Heraldry starts. The [glossary]({{< relref "glossary" >}}) lists every term in one place.
 
 {{< insight >}}
 The problem is not missing documentation. It is **missing navigation** between dimensions of the same architecture.
@@ -16,13 +24,13 @@ The problem is not missing documentation. It is **missing navigation** between d
 
 ## A model you cannot walk through
 
-Structurizr and its DSL are powerful: a text model, several views, one source of truth. We still love it. But once the stack grows, a view becomes a poster. You zoom, you pan, you lose context, you open another view. Themes are static: brand colours, shapes and icons are hand-maintained in the model, and changing how things look means editing the model. There is no on-the-fly switching, the way layers work in Google Earth, so live exploration stays painful. The diagram is correct and yet nobody *wants* to explore it.
+Structurizr and its DSL are powerful: one source of truth, several views. We still love it. But once the stack grows, a view becomes a poster. You zoom, you pan, you lose context, you open another view. Themes are static: brand colours, shapes and icons are hand-maintained in the model, and changing how things look means editing the model. There is no on-the-fly switching, the way layers work in Google Earth, so live exploration stays painful. The diagram is correct and yet nobody *wants* to explore it.
 
 {{< visual src="structurizr-pains.svg" kind="diagram" caption="What we love in Structurizr stays. What we miss is the way from one dimension to the next." >}}
 
 ## Decisions you can only read in sequence
 
-ADRs are one of the best habits in the discipline. They are also files. To follow a decision chain you jump from markdown to markdown, holding supersession in your head. Which elements did this decision touch? Which are still affected? The ADR knows. The model does not.
+ADRs are one of the best habits in the discipline. They are also files. To follow a decision chain you jump from markdown to markdown, holding supersession (which decision replaced which) in your head. Which elements did this decision touch? Which are still affected? The ADR knows. The model does not.
 
 {{< visual src="adr-pains.svg" kind="diagram" caption="What we love in ADRs stays. What we miss is the link between a decision and the rest." >}}
 
